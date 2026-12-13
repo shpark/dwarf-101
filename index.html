@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DWARF Conceptual Hierarchy (Vanilla DOT SVGs)</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 1.5rem 2rem; line-height: 1.5; }
+  nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 0.75rem; border-bottom: 1px solid #ccc; }
+  section { margin: 2rem 0 3rem; }
+  .svg-wrap { overflow-x: auto; border: 1px solid #ddd; padding: 1rem; background: #fff; }
+  .svg-wrap object, .svg-wrap img { max-width: none; display: block; }
+  .actions { font-size: 0.9rem; margin-bottom: 0.5rem; }
+</style>
+</head>
+<body>
+<h1>DWARF Conceptual Hierarchy</h1>
+<p>Four vanilla Graphviz DOT diagrams covering DWARF specification, internal workings, and use-cases.</p>
+<nav>
+  <a href="#overview">00 Overview</a>
+  <a href="#spec">01 Spec &amp; Format</a>
+  <a href="#internals">02 Internal Workings</a>
+  <a href="#usecases">03 Use-Cases &amp; Consumers</a>
+</nav>
+
+<section id="overview">
+  <h2>00. Master Conceptual Hierarchy</h2>
+  <div class="actions"><a href="00_overview.svg" target="_blank">Open raw SVG in new tab</a></div>
+  <div class="svg-wrap"><img src="00_overview.svg" alt="DWARF Master Conceptual Hierarchy"></div>
+</section>
+
+<section id="spec">
+  <h2>01. Specification &amp; ELF Section Hierarchy</h2>
+  <div class="actions"><a href="01_spec_format.svg" target="_blank">Open raw SVG in new tab</a></div>
+  <div class="svg-wrap"><img src="01_spec_format.svg" alt="DWARF Specification and ELF Section Hierarchy"></div>
+</section>
+
+<section id="internals">
+  <h2>02. Internal Workings: Data Models &amp; Virtual Machines</h2>
+  <div class="actions"><a href="02_internal_workings.svg" target="_blank">Open raw SVG in new tab</a></div>
+  <div class="svg-wrap"><img src="02_internal_workings.svg" alt="DWARF Internal Workings: Data Models and Virtual Machines"></div>
+</section>
+
+<section id="usecases">
+  <h2>03. Use-Cases, Execution Contexts &amp; Consumers</h2>
+  <div class="actions"><a href="03_use_cases_consumers.svg" target="_blank">Open raw SVG in new tab</a></div>
+  <div class="svg-wrap"><img src="03_use_cases_consumers.svg" alt="DWARF Use-Cases, Execution Contexts and Consumers"></div>
+</section>
+</body>
+</html>
